@@ -1,0 +1,27 @@
+Savings Account Policy
+
+Our standard savings account earns 2.10% APY (Annual Percentage Yield),
+compounded monthly. There is no minimum balance requirement to open the
+account or to earn the advertised rate.
+
+Interest calculation: interest accrues daily based on your end-of-day
+balance, but it is only credited (actually added) to your account once
+per month, on the last business day of the month. This means your
+account statement will show one interest payment per month even though
+the underlying calculation happens every day.
+
+Compounding: because interest is compounded monthly, each month's
+interest calculation includes any interest credited in previous months.
+Over time this produces a small additional return compared to simple
+(non-compounding) interest at the same rate.
+
+Account tiers: the 2.10% APY applies to the standard savings account.
+We also offer a High-Yield Savings product with a variable rate that is
+reviewed quarterly; ask a representative for the current High-Yield rate,
+as it is not fixed and changes with market conditions.
+
+Withdrawals: standard savings accounts allow up to 6 withdrawals or
+transfers out per statement cycle under federal Regulation D guidance
+history; exceeding this may result in a fee or account conversion,
+though enforcement of this limit has varied by institution since 2020
+regulatory changes gave banks more discretion.

@@ -1,0 +1,30 @@
+Overdraft Policy
+
+Overdraft fees are $34 per transaction when your account balance goes
+negative and a transaction is still authorized to complete. Fees are
+capped at 3 occurrences per day, meaning the maximum you can be charged
+in overdraft fees in a single day is $102, regardless of how many
+additional transactions overdraft that same day.
+
+Overdraft Grace program: customers enrolled in Overdraft Grace are not
+charged the overdraft fee if they bring their account balance back to
+positive by the end of the next business day. This is an automatic
+waiver, not a refund you need to request, as long as you are enrolled.
+
+Enrollment: Overdraft Grace enrollment is opt-in and can typically be
+managed through the mobile app under Account Settings, or by contacting
+support directly. Not all account types are eligible.
+
+Overdraft Protection (separate from Overdraft Grace): this is a linked-
+account feature where funds are automatically transferred from a linked
+savings account or line of credit to cover a potential overdraft before
+it happens, avoiding the fee entirely. A smaller transfer fee may apply
+depending on account type.
+
+Declined vs. paid transactions: not every transaction that would
+overdraft your account is automatically paid — for debit card purchases
+and ATM withdrawals, you must opt in to overdraft coverage or the
+transaction will simply be declined at no charge. Checks and automatic
+payments (like utility bills) may still be paid into overdraft even
+without opt-in, since federal rules treat these differently from
+one-time debit card transactions.

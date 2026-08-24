@@ -1,0 +1,36 @@
+# Fine-tuning experiment config (Workstream 3 / Section 10)
+# Base model per Workstream 2's finalized selection.
+
+base_model: "Qwen/Qwen3-8B"          # Hugging Face repo ID (for QLoRA training)
+ollama_tag: "qwen3:8b"                # Ollama tag (for baseline/inference evaluation)
+
+train_data: "data/processed/finetuning/train.jsonl"
+val_data: "data/processed/finetuning/val.jsonl"
+test_data: "data/processed/finetuning/test.jsonl"
+
+output_dir: "models/finetuned/qwen3-8b-banking-lora"
+
+# LoRA / QLoRA hyperparameters -- justification in documentation/finetuning_prompt_format.md
+# and Workstream 3 report. These are standard, well-documented starting points
+# for a small (35-example) instruction dataset -- not tuned via search, since
+# a hyperparameter sweep isn't justified at this dataset size.
+lora_r: 16          # standard rank for small instruction-tuning sets; higher r (32+) risks
+                     # overfitting on only 35 training examples
+lora_alpha: 32       # 2x r, the commonly recommended alpha:r ratio
+lora_dropout: 0.05
+target_modules: ["q_proj", "k_proj", "v_proj", "o_proj"]
+
+epochs: 3            # small dataset -- 3 epochs balances adaptation vs. overfitting risk;
+                     # monitor val loss and stop early if it starts rising
+batch_size: 4
+learning_rate: 2e-4  # standard LoRA learning rate (higher than full fine-tuning,
+                     # since only adapter weights are updated)
+
+quantization: "nf4 (4-bit, QLoRA)"
+compute_dtype: "bfloat16"
+
+# Hardware -- fill in with actual values once run
+hardware:
+  gpu: "[PENDING]"
+  vram_gb: "[PENDING]"
+  training_time_minutes: "[PENDING]"

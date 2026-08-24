@@ -1,0 +1,10 @@
+# RAG experiment config (Section 12)
+models:
+  - "qwen3:8b"
+  - "gemma3:4b"
+  - "phi4-mini"
+backend: "ollama"
+test_cases_csv: "data/evaluation/test_cases.csv"
+rag_index: "data/processed/index"
+top_k: 4
+output_log: "results/logs/rag_run.csv"

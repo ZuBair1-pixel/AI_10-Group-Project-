@@ -1,0 +1,12 @@
+# Baseline experiment config (Section 7)
+# Updated to match Workstream 1 (Industry Research) + Workstream 2 (Model
+# Selection) final model choices — see documentation/workstreams/
+models:
+  - "qwen3:8b"
+  - "gemma3:4b"
+  - "phi4-mini"
+backend: "ollama"
+test_cases_csv: "data/evaluation/test_cases.csv"
+rag_index: null
+top_k: 4
+output_log: "results/logs/baseline_run.csv"

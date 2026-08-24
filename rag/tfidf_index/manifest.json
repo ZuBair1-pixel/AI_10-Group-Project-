@@ -1,0 +1,8 @@
+{
+  "source_dir": "data/raw/rag_knowledge_base",
+  "num_documents": 5,
+  "num_chunks": 22,
+  "chunk_size": 500,
+  "vectorizer": "TF-IDF (scikit-learn), stop_words=english, max_features=2000",
+  "build_time_seconds": 0.0074
+}

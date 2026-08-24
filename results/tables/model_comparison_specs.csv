@@ -1,0 +1,5 @@
+model,params,context_len,license,commercial_use,approx_vram_q4_gb,finetune_support,rag_support,local_deploy,measured_accuracy,measured_speed,measured_hallucination_rate
+Qwen3-8B,8.2B,131K,Apache 2.0,Unrestricted,5-6,Yes (SFT/DPO/GRPO),Yes,Ollama/llama.cpp/vLLM,PENDING,PENDING,PENDING
+Gemma 3 4B,4B,128K,"Gemma license (custom, commercial use permitted)",Permitted (review terms),2.2,Yes (PEFT),Yes,Ollama/LM Studio,PENDING,PENDING,PENDING
+Phi-4-mini (3.8B),3.8B,128K,MIT,Unrestricted,<4,Yes (SFT/DPO),Yes,Ollama/llama.cpp,PENDING,PENDING,PENDING
+Mistral Small 3.1 (24B),24B,128K,Apache 2.0,Unrestricted,14-16,Not benchmarked (comparison-only),Yes (per vendor docs),Ollama/vLLM,PENDING,PENDING,PENDING

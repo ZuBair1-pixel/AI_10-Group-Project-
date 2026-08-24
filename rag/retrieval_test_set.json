@@ -1,0 +1,22 @@
+[
+  {"query": "What is the APY on the standard savings account?", "expected_source": "savings_accounts"},
+  {"query": "How often is savings interest compounded?", "expected_source": "savings_accounts"},
+  {"query": "Is there a minimum balance for savings?", "expected_source": "savings_accounts"},
+  {"query": "How many withdrawals can I make from savings per month?", "expected_source": "savings_accounts"},
+  {"query": "How much is charged per overdraft?", "expected_source": "overdraft_policy"},
+  {"query": "What is Overdraft Grace and how do I avoid the fee?", "expected_source": "overdraft_policy"},
+  {"query": "Will a debit card purchase be declined if I don't have enough money?", "expected_source": "overdraft_policy"},
+  {"query": "What is the daily maximum for overdraft fees?", "expected_source": "overdraft_policy"},
+  {"query": "What is the APR range for a personal loan?", "expected_source": "personal_loans"},
+  {"query": "Does checking my loan rate hurt my credit score?", "expected_source": "personal_loans"},
+  {"query": "Is there a penalty for paying off my loan early?", "expected_source": "personal_loans"},
+  {"query": "What loan term lengths are available?", "expected_source": "personal_loans"},
+  {"query": "What time do I need to submit a domestic wire for same-day processing?", "expected_source": "wire_transfers"},
+  {"query": "How long do international wires take?", "expected_source": "wire_transfers"},
+  {"query": "Can I cancel a wire transfer after I send it?", "expected_source": "wire_transfers"},
+  {"query": "How many days do I have to dispute a transaction?", "expected_source": "dispute_resolution"},
+  {"query": "When will I get provisional credit after filing a dispute?", "expected_source": "dispute_resolution"},
+  {"query": "How long can the bank take to investigate my dispute?", "expected_source": "dispute_resolution"},
+  {"query": "What counts as a valid reason to dispute a charge?", "expected_source": "dispute_resolution"},
+  {"query": "What's the current Federal Reserve interest rate?", "expected_source": "NONE_OUT_OF_SCOPE"}
+]

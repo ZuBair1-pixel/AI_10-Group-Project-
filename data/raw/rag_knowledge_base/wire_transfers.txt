@@ -1,0 +1,27 @@
+Wire Transfer Policy
+
+Domestic wire transfers submitted before 4:00 PM ET on a business day
+are processed the same day. Transfers submitted after this cutoff, or
+on a non-business day (weekends and federal holidays), are processed
+on the next available business day instead.
+
+International wire transfers have an earlier cutoff of 1:00 PM ET on a
+business day, and take longer to complete overall — typically 1 to 3
+business days, depending on the destination country, intermediary
+banks involved, and currency conversion requirements.
+
+Fees: domestic outgoing wires typically carry a flat fee, while
+international wires often have a higher flat fee plus a currency
+conversion spread if the transfer is not in US dollars. Incoming wires
+(domestic or international) are usually free or carry a smaller fee
+than outgoing wires.
+
+Same-day vs. next-day: "same-day processing" means the wire leaves our
+systems that day; it does not guarantee same-day arrival at the
+recipient's bank, since receiving institutions have their own processing
+windows.
+
+Cancellation: wires can typically be cancelled or recalled only before
+they have been processed and sent. Once a wire has left our systems, a
+recall request can be submitted to the receiving bank, but completion is
+not guaranteed and may take several business days.

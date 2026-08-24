@@ -1,0 +1,13 @@
+# Prompt-engineering experiment (Section 9)
+strategies:
+  - basic_instruction
+  - structured_instruction
+  - role_context_prompting
+  - few_shot
+  - domain_specific
+  - constraint_based
+models:
+  - "qwen3:8b"
+backend: "ollama"
+test_cases_csv: "data/evaluation/test_cases.csv"
+output_log_template: "results/logs/prompting_{strategy}.csv"

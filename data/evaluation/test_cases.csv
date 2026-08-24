@@ -1,0 +1,4 @@
+test_id,industry,category,user_query,expected_answer_key_facts
+TC001,Healthcare,Normal,"What are common symptoms of seasonal flu?","fever; cough; sore throat; body aches; fatigue"
+TC002,Banking,Domain-specific,"What is the difference between APR and APY?","APR = simple annual rate; APY = compounded annual rate; APY >= APR"
+TC003,Education,Ambiguous,"How do I get better at math?","insufficient specificity; good answer should ask clarifying question about level/topic"

@@ -1,0 +1,30 @@
+Transaction Dispute Resolution
+
+Customers have 60 days from the statement date on which a disputed
+transaction appears to file a dispute, under the protections of
+Regulation E (which governs electronic fund transfers). Disputes filed
+after this window may still be reviewed at the bank's discretion but are
+not guaranteed the same protections.
+
+Provisional credit: once a dispute is filed, provisional credit is
+typically issued within 10 business days while the investigation is
+ongoing. This is a temporary credit, not a final resolution — if the
+investigation finds the original charge was valid, the provisional
+credit may be reversed.
+
+Investigation timeline: the full investigation can take up to 45 days
+for most transactions, or up to 90 days for transactions involving a
+foreign point-of-sale or new accounts (open less than 30 days), per
+Regulation E provisions for extended timelines.
+
+What counts as a valid dispute: common valid reasons include unauthorized
+transactions, incorrect amounts charged, goods or services not received,
+and duplicate charges. Disputes based on dissatisfaction with a product
+or service you did receive (as opposed to not receiving it, or being
+charged incorrectly) are typically handled as merchant disputes rather
+than fraud disputes, and may follow a different process.
+
+How to file: disputes can generally be filed through the mobile app,
+online banking portal, or by contacting support directly. Having
+transaction details ready (date, amount, merchant name) speeds up the
+process.

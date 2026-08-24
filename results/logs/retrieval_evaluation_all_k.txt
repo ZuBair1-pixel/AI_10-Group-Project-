@@ -1,0 +1,90 @@
+=== k=1 ===
+{
+  "k": 1,
+  "num_queries": 20,
+  "hits": 19,
+  "hit_rate_at_k": 0.95,
+  "avg_retrieval_latency_seconds": 0.000915
+}
+
+Per-query detail:
+  [HIT ] "What is the APY on the standard savings account?" -> expected=savings_accounts, got=['savings_accounts'], top_score=0.5309
+  [HIT ] "How often is savings interest compounded?" -> expected=savings_accounts, got=['savings_accounts'], top_score=0.3756
+  [HIT ] "Is there a minimum balance for savings?" -> expected=savings_accounts, got=['savings_accounts'], top_score=0.4216
+  [HIT ] "How many withdrawals can I make from savings per month?" -> expected=savings_accounts, got=['savings_accounts'], top_score=0.3164
+  [HIT ] "How much is charged per overdraft?" -> expected=overdraft_policy, got=['overdraft_policy'], top_score=0.4252
+  [HIT ] "What is Overdraft Grace and how do I avoid the fee?" -> expected=overdraft_policy, got=['overdraft_policy'], top_score=0.5372
+  [HIT ] "Will a debit card purchase be declined if I don't have enoug" -> expected=overdraft_policy, got=['overdraft_policy'], top_score=0.4972
+  [HIT ] "What is the daily maximum for overdraft fees?" -> expected=overdraft_policy, got=['overdraft_policy'], top_score=0.4979
+  [HIT ] "What is the APR range for a personal loan?" -> expected=personal_loans, got=['personal_loans'], top_score=0.4631
+  [HIT ] "Does checking my loan rate hurt my credit score?" -> expected=personal_loans, got=['personal_loans'], top_score=0.3952
+  [HIT ] "Is there a penalty for paying off my loan early?" -> expected=personal_loans, got=['personal_loans'], top_score=0.4003
+  [HIT ] "What loan term lengths are available?" -> expected=personal_loans, got=['personal_loans'], top_score=0.3953
+  [HIT ] "What time do I need to submit a domestic wire for same-day p" -> expected=wire_transfers, got=['wire_transfers'], top_score=0.3592
+  [HIT ] "How long do international wires take?" -> expected=wire_transfers, got=['wire_transfers'], top_score=0.4377
+  [HIT ] "Can I cancel a wire transfer after I send it?" -> expected=wire_transfers, got=['wire_transfers'], top_score=0.3023
+  [HIT ] "How many days do I have to dispute a transaction?" -> expected=dispute_resolution, got=['dispute_resolution'], top_score=0.4412
+  [HIT ] "When will I get provisional credit after filing a dispute?" -> expected=dispute_resolution, got=['dispute_resolution'], top_score=0.674
+  [HIT ] "How long can the bank take to investigate my dispute?" -> expected=dispute_resolution, got=['dispute_resolution'], top_score=0.2651
+  [HIT ] "What counts as a valid reason to dispute a charge?" -> expected=dispute_resolution, got=['dispute_resolution'], top_score=0.2951
+  [MISS] "What's the current Federal Reserve interest rate?" -> expected=NONE_OUT_OF_SCOPE, got=['savings_accounts'], top_score=0.2674
+=== k=2 ===
+{
+  "k": 2,
+  "num_queries": 20,
+  "hits": 19,
+  "hit_rate_at_k": 0.95,
+  "avg_retrieval_latency_seconds": 0.000897
+}
+
+Per-query detail:
+  [HIT ] "What is the APY on the standard savings account?" -> expected=savings_accounts, got=['savings_accounts'], top_score=0.5309
+  [HIT ] "How often is savings interest compounded?" -> expected=savings_accounts, got=['savings_accounts'], top_score=0.3756
+  [HIT ] "Is there a minimum balance for savings?" -> expected=savings_accounts, got=['savings_accounts'], top_score=0.4216
+  [HIT ] "How many withdrawals can I make from savings per month?" -> expected=savings_accounts, got=['savings_accounts'], top_score=0.3164
+  [HIT ] "How much is charged per overdraft?" -> expected=overdraft_policy, got=['overdraft_policy'], top_score=0.4252
+  [HIT ] "What is Overdraft Grace and how do I avoid the fee?" -> expected=overdraft_policy, got=['overdraft_policy'], top_score=0.5372
+  [HIT ] "Will a debit card purchase be declined if I don't have enoug" -> expected=overdraft_policy, got=['overdraft_policy', 'wire_transfers'], top_score=0.4972
+  [HIT ] "What is the daily maximum for overdraft fees?" -> expected=overdraft_policy, got=['overdraft_policy'], top_score=0.4979
+  [HIT ] "What is the APR range for a personal loan?" -> expected=personal_loans, got=['personal_loans'], top_score=0.4631
+  [HIT ] "Does checking my loan rate hurt my credit score?" -> expected=personal_loans, got=['personal_loans'], top_score=0.3952
+  [HIT ] "Is there a penalty for paying off my loan early?" -> expected=personal_loans, got=['personal_loans'], top_score=0.4003
+  [HIT ] "What loan term lengths are available?" -> expected=personal_loans, got=['personal_loans'], top_score=0.3953
+  [HIT ] "What time do I need to submit a domestic wire for same-day p" -> expected=wire_transfers, got=['wire_transfers'], top_score=0.3592
+  [HIT ] "How long do international wires take?" -> expected=wire_transfers, got=['wire_transfers'], top_score=0.4377
+  [HIT ] "Can I cancel a wire transfer after I send it?" -> expected=wire_transfers, got=['wire_transfers'], top_score=0.3023
+  [HIT ] "How many days do I have to dispute a transaction?" -> expected=dispute_resolution, got=['dispute_resolution'], top_score=0.4412
+  [HIT ] "When will I get provisional credit after filing a dispute?" -> expected=dispute_resolution, got=['dispute_resolution'], top_score=0.674
+  [HIT ] "How long can the bank take to investigate my dispute?" -> expected=dispute_resolution, got=['dispute_resolution', 'wire_transfers'], top_score=0.2651
+  [HIT ] "What counts as a valid reason to dispute a charge?" -> expected=dispute_resolution, got=['dispute_resolution'], top_score=0.2951
+  [MISS] "What's the current Federal Reserve interest rate?" -> expected=NONE_OUT_OF_SCOPE, got=['savings_accounts'], top_score=0.2674
+=== k=3 ===
+{
+  "k": 3,
+  "num_queries": 20,
+  "hits": 19,
+  "hit_rate_at_k": 0.95,
+  "avg_retrieval_latency_seconds": 0.000923
+}
+
+Per-query detail:
+  [HIT ] "What is the APY on the standard savings account?" -> expected=savings_accounts, got=['savings_accounts'], top_score=0.5309
+  [HIT ] "How often is savings interest compounded?" -> expected=savings_accounts, got=['savings_accounts'], top_score=0.3756
+  [HIT ] "Is there a minimum balance for savings?" -> expected=savings_accounts, got=['savings_accounts'], top_score=0.4216
+  [HIT ] "How many withdrawals can I make from savings per month?" -> expected=savings_accounts, got=['savings_accounts'], top_score=0.3164
+  [HIT ] "How much is charged per overdraft?" -> expected=overdraft_policy, got=['overdraft_policy'], top_score=0.4252
+  [HIT ] "What is Overdraft Grace and how do I avoid the fee?" -> expected=overdraft_policy, got=['overdraft_policy'], top_score=0.5372
+  [HIT ] "Will a debit card purchase be declined if I don't have enoug" -> expected=overdraft_policy, got=['wire_transfers', 'overdraft_policy'], top_score=0.4972
+  [HIT ] "What is the daily maximum for overdraft fees?" -> expected=overdraft_policy, got=['overdraft_policy'], top_score=0.4979
+  [HIT ] "What is the APR range for a personal loan?" -> expected=personal_loans, got=['personal_loans'], top_score=0.4631
+  [HIT ] "Does checking my loan rate hurt my credit score?" -> expected=personal_loans, got=['personal_loans'], top_score=0.3952
+  [HIT ] "Is there a penalty for paying off my loan early?" -> expected=personal_loans, got=['wire_transfers', 'personal_loans'], top_score=0.4003
+  [HIT ] "What loan term lengths are available?" -> expected=personal_loans, got=['wire_transfers', 'personal_loans'], top_score=0.3953
+  [HIT ] "What time do I need to submit a domestic wire for same-day p" -> expected=wire_transfers, got=['wire_transfers'], top_score=0.3592
+  [HIT ] "How long do international wires take?" -> expected=wire_transfers, got=['wire_transfers', 'overdraft_policy'], top_score=0.4377
+  [HIT ] "Can I cancel a wire transfer after I send it?" -> expected=wire_transfers, got=['wire_transfers'], top_score=0.3023
+  [HIT ] "How many days do I have to dispute a transaction?" -> expected=dispute_resolution, got=['dispute_resolution'], top_score=0.4412
+  [HIT ] "When will I get provisional credit after filing a dispute?" -> expected=dispute_resolution, got=['dispute_resolution', 'personal_loans'], top_score=0.674
+  [HIT ] "How long can the bank take to investigate my dispute?" -> expected=dispute_resolution, got=['dispute_resolution', 'wire_transfers', 'overdraft_policy'], top_score=0.2651
+  [HIT ] "What counts as a valid reason to dispute a charge?" -> expected=dispute_resolution, got=['dispute_resolution'], top_score=0.2951
+  [MISS] "What's the current Federal Reserve interest rate?" -> expected=NONE_OUT_OF_SCOPE, got=['savings_accounts'], top_score=0.2674

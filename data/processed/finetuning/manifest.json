@@ -1,0 +1,14 @@
+{
+  "source": "data/raw/finetuning/banking_support_dataset.jsonl",
+  "total_after_cleaning": 50,
+  "train": 35,
+  "val": 7,
+  "test": 8,
+  "split_ratios": {
+    "train": 0.7,
+    "val": 0.15,
+    "test": 0.15
+  },
+  "random_seed": 42,
+  "prompt_template": "### Instruction:\n{instruction}\n\n### Response:\n{output}"
+}

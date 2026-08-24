@@ -1,0 +1,49 @@
+# Core
+python-dotenv==1.0.1
+pyyaml==6.0.2
+pandas==2.2.2
+numpy==1.26.4
+
+# Model inference (local)
+ollama==0.3.3              # simplest local runtime for GGUF-quantized models
+transformers==4.44.2       # for HF-hosted models / tokenizer-level metrics
+torch==2.4.0                # required by transformers/PEFT
+accelerate==0.33.0
+
+# Fine-tuning (PEFT/LoRA/QLoRA)
+peft==0.12.0
+bitsandbytes==0.43.3        # 4-bit/8-bit quantization for QLoRA
+datasets==2.21.0
+
+# RAG
+sentence-transformers==3.0.1   # embedding model
+chromadb==0.5.5                 # vector database (lightweight, local, no server needed)
+langchain==0.2.14               # chunking + retrieval orchestration
+langchain-community==0.2.12
+pypdf==4.3.1                    # document loading
+
+# Evaluation & stats
+scikit-learn==1.5.1
+scipy==1.14.0
+rouge-score==0.1.2
+sacrebleu==2.4.3
+
+# Resource monitoring
+psutil==6.0.0
+gputil==1.4.0
+
+# Visualization
+matplotlib==3.9.2
+seaborn==0.13.2
+
+# Notebooks
+jupyter==1.0.0
+
+# NOTE ON JUSTIFICATION (Section 5 requirement):
+# - Ollama: simplest reproducible way to run quantized open-weight models locally,
+#   avoids manual GGUF/llama.cpp build steps.
+# - Chroma over FAISS: no external server, persists to disk, easier reproducibility
+#   for a student project; FAISS is a fine substitute if raw speed matters more.
+# - bitsandbytes + PEFT: standard, well-documented QLoRA stack, avoids full fine-tuning
+#   VRAM costs.
+# - sentence-transformers: local embeddings, no API cost, works offline.
